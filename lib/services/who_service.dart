@@ -4,7 +4,7 @@ import 'dart:convert';
 
 class WHOService {
   final Dio _dio = Dio();
-  final String backendUrl = 'http://localhost:3000';
+  final String backendUrl = 'http://192.168.1.20:3000';
   final String _historyKey = 'who_chat_history';
 
   // Obtenir une réponse à une question sans utiliser Gemini

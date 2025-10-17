@@ -8,10 +8,10 @@ class AppConfig {
   static const int WEBSOCKET_PORT = 8080;
   
   // URLs complets pour les différents services
-  static String get BASE_URL => "http://$SERVER_IP:$API_PORT/";
-  static String get ANALYSIS_URL => "http://$SERVER_IP:$ANALYSIS_PORT/";
-  static String get WEBSOCKET_URL => "ws://$SERVER_IP:$WEBSOCKET_PORT";
-  
+  static String get BASE_URL => "http://192.168.1.20:$API_PORT/";
+  static String get ANALYSIS_URL => "http://192.168.1.20:$ANALYSIS_PORT/";
+  static String get WEBSOCKET_URL => "ws://192.168.1.20:$WEBSOCKET_PORT/";
+
   // Chemins d'accès spécifiques
   static String get UPLOADS_PATH => "${BASE_URL}uploads/";
   static String get DEFAULT_PROFILE_PICTURE => "${UPLOADS_PATH}profiles/default.png";
